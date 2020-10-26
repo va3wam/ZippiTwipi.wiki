@@ -6,7 +6,7 @@ Welcome to the ZippiTwipi wiki! This robot is an experimental platform used to e
 * A KeeYees 10pcs 4 Channels IIC I2C Logic Level Converter Bi-Directional Module 3.3V to 5V Shifter for Arduino is used to convert I2C signal levels between the ESP32 (3.3VDC) and the MD25 (5.0 VDC)
 
 ## MD25
-The I2C interface of the MD25 H-bridge has two notable characteristics. First, the line level is 5VDC instead of 3VDC. Second, 100KHz is the upper speed limit for MD25 H-Bridge. 
+The I2C interface of the MD25 H-bridge has two notable characteristics. First, the line level is 5VDC instead of 3VDC. Second, 100KHz is the upper speed limit for MD25 H-Bridge instead of the 400KHz that the ESP32 is capable of. 
    
 ## EMG30
 The EMG30 is a 12v motor fully equipped with encoders and a 30:1 reduction gearbox. Here are its specs.
