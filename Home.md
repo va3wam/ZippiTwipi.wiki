@@ -43,7 +43,7 @@ The EMG30 is a 12v motor fully equipped with encoders and a 30:1 reduction gearb
 * On/off switch with blue LED - the long one
 * Rugged Metal On/Off Switch with Blue LED Ring - 16mm Blue On/Off
 * Product Link: [Rugged Metal On/Off Switch with Blue LED Ring - 16mm Blue](https://www.adafruit.com/product/915#technical-details)
-* + and - posts on the outside are for the LED
+* Positive and negative posts on the outside are for the LED
 * C1 - To the thing being powered
 * NO1 - When button is down - from battery positive?
 * NC1 - When button is up - from nothing?
