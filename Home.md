@@ -58,6 +58,10 @@ The EMG30 is a 12v motor fully equipped with encoders and a 30:1 reduction gearb
 * Rated output 4.22W 
 * Encoder counts 360 per drive shaft turn
 
+## MPU6050
+This is the development board that houses the gyroscope and accelerometer used to detect the orientaiton of the robot. 
+This board well documented [here](https://github.com/va3wam/va3wam.github.io/wiki/Electronic-Components)
+
 ## On/Off Switch
 * Purpose: Turn main power on and off 
 * On/off switch with blue LED - the long one
@@ -85,6 +89,10 @@ The EMG30 is a 12v motor fully equipped with encoders and a 30:1 reduction gearb
 * B - Huzzah GPIO. Pull to ground to light up. Use PWM to mix colours with other LEDs
 * Decide what LED colours mean later
 
-## MPU6050
-This is the development board that houses the gyroscope and accelerometer used to detect the orientaiton of the robot. 
-This board well documented [here](https://github.com/va3wam/va3wam.github.io/wiki/Electronic-Components)
+## Limit Switches
+Twidec/12Pcs 5A 125 250V AC SPDT 1NO Short Metal Hinge Roller Lever Arm Switch Snap Action Button Type 2 Pins Mini Micro Limit Switch KW11-3Z09 are mounted at the front and back  of the robot. They are used to both detect when the robot falls over as well as to hold the robot at an angle which will allow the robot to self balance from rest.
+
+* Model: KW11-3Z-09 Material : Plastic, Metal.Body size ：20mm x 6mm x 10.6mm/0.79"x0.25"x0.4"（L*W*H）
+* Rated Current and Voltage:5A 125V 250VAC.
+* Contact Type: 1NO ；Switch lifetime:1,000,000 times.
+* Purchase [here](https://www.amazon.ca/gp/product/B07PHW3H27/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1)
