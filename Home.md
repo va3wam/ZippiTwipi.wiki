@@ -56,7 +56,7 @@ The EMG30 is a 12v motor fully equipped with encoders and a 30:1 reduction gearb
 * Momentary push button - the short one 
 * Button behaviour - Normally Open
 * Product Link: [Rugged Metal Pushbutton - 16mm 6V RGB Momentary](https://www.adafruit.com/product/3350) 
-* [Datasheet] (https://cdn-shop.adafruit.com/product-files/3350/C5279+datasheet+PM161F-10E-RGB-12V-S-IP67.pdf)
+* Technical Specs: [Datasheet](https://cdn-shop.adafruit.com/product-files/3350/C5279+datasheet+PM161F-10E-RGB-12V-S-IP67.pdf)
 * Copper left - Connect to Huzzah reset button
 * Copper right - Connect to GND
 * C+ -  This is the anode. Connect to 3-6VDC or use 1K ohm resistor in series with the LED cathodes to keep the LED current at around 20mA.
