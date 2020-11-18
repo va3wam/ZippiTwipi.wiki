@@ -23,6 +23,27 @@ The following development boards and sub-boards are used for this rapid prototyp
 * A pair of Robot Electronics EMG30 - GearMotors with encoders drive the wheels of the robot
 * A KeeYees 4 Channel I2C Logic Level Converter Bi-Directional Module 3.3V to 5V Shifter for Arduino. THis is used to convert I2C signal levels between the ESP32 (3.3VDC) and the MD25 (5.0 VDC)
 
+## Huzzah32
+This is the Adafruit development for the Espressif ESP32 SOC. It is the main brains of the robot. This board well  documented [here]()
+
+## LM2596 Power Transformer 4 Independent Channel 3.3V/5V/12V/Adjustable Power Supply Converter Module
+This is the module that convert the 20VDC battery power to the different voltages required by the robot's circuitry. It can be ordered [here](https://www.amazon.ca/gp/product/B082SN82HV/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
+ 
+Feature:
+1. 3.3v, 5V, 12V fixed voltage output and adjustable voltage output.
+2. Adjustable output voltage range 1.2V~37V.
+3. Adopts 150KHz internal oscillation frequency, belongs to the second generation of switching voltage regulator, low power consumption, high efficiency.
+4. 4-40V input voltage, with over-current fuse protection.
+5. Good output linearity and adjustable load.
+6. Low power standby mode, IQ typical value 80uA.
+7. TTL power outage capability.
+
+Specification:
+* Item Type: 4 Channel Power Supply Module
+* Input Voltage: 4-40V
+* Output Voltage: 3.3v, 5V, 12V, Adjustable 1.2V～37V±4%
+* Output Current: Max 3A )
+
 ## MD25
 The I2C interface of the MD25 H-bridge has two notable characteristics. First, the line level is 5VDC instead of 3VDC. Second, 100KHz is the upper speed limit for MD25 H-Bridge instead of the 400KHz that the ESP32 is capable of. 
    
