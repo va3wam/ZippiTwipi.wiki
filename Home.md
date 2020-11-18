@@ -15,7 +15,7 @@ The design goals of this iteration of robot build builds upon what has been lear
 * Refine our use of releases
 * Refine our use of branching
 
-# Design
+# Key Components
 The following development boards and sub-boards are used for this rapid prototype:
 
 * The Adafruit Huzzah32 development board is used for core logic
@@ -37,4 +37,35 @@ The EMG30 is a 12v motor fully equipped with encoders and a 30:1 reduction gearb
 * Stall current 2.5A 
 * Rated output 4.22W 
 * Encoder counts 360 per drive shaft turn
+
+## On/Off Switch
+On/off switch with blue LED - the long one
+Rugged Metal On/Off Switch with Blue LED Ring - 16mm Blue On/Off
+Product Link: https://www.adafruit.com/product/915#technical-details
+
++ and - posts on the outside are for the LED
+C1 - To the thing being powered
+NO1 - When button is down - from battery positive?
+NC1 - When button is up - from nothing?
+Acts as main power on/off switch
+LED off = power off
+LED flashing = booting up
+LED solid on = Powered up and ready
+Purpose: Turn main power on and off 
+
+## Reset Switch
+Momentary push button - the short one 
+Button behaviour - Normally Open
+Rugged Metal Pushbutton - 16mm 6V RGB Momentary
+Product Link: https://www.adafruit.com/product/3350
+Datasheet: https://cdn-shop.adafruit.com/product-files/3350/C5279+datasheet+PM161F-10E-RGB-12V-S-IP67.pdf
+
+Copper left - Connect to Huzzah reset button
+Copper right - Connect to GND
+C+ -  This is the anode. Connect to 3-6VDC or use 1K ohm resistor in series with the LED cathodes to keep the LED current at around 20mA.
+R - Huzzah GPIO. Pull to ground to light up. Use PWM to mix colours with other LEDs 
+G - Huzzah GPIO. Pull to ground to light up. Use PWM to mix colours with other LEDs
+B - Huzzah GPIO. Pull to ground to light up. Use PWM to mix colours with other LEDs
+Decide what LED colours mean later
+Purpose: Reset Huzzah
 
