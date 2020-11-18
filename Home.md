@@ -105,3 +105,9 @@ To power the ESP32 from the battery a zdyCGTime Micro USB Screw Terminal Block C
 
 ## Battery Mounting Port
 The quick-change battery feature is possible thanks to the Battery Adapter for DeWALT 20v Max 18v Dock Power which can be purchased [here](https://www.amazon.com/gp/product/B08B1GLBCV/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
+
+## FeatherWing Tripler Mini Kit 
+This is a prototyping board for Adafruit Feather compatible boards, which is what the Huzzah32 is.
+
+## OLED
+The information display used on this robot is an Adafruit FeatherWing OLED - 128x64 OLED Add-on For Feather (STEMMA QT / Qwiic)
