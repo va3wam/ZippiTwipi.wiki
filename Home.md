@@ -26,8 +26,8 @@ The following development boards and sub-boards are used for this rapid prototyp
 ## Huzzah32
 This is the Adafruit development for the Espressif ESP32 SOC. It is the main brains of the robot. This board well  documented [here]()
 
-## LM2596 Power Transformer 4 Independent Channel 3.3V/5V/12V/Adjustable Power Supply Converter Module
-This is the module that convert the 20VDC battery power to the different voltages required by the robot's circuitry. It can be ordered [here](https://www.amazon.ca/gp/product/B082SN82HV/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
+## 4 Channel LM2596 Power Converter
+The LM2596 Power Transformer 4 Independent Channel 3.3V/5V/12V/Adjustable Power Supply Converter Module converts the 20VDC battery power to the different voltages required by the robot's circuitry. It can be ordered [here](https://www.amazon.ca/gp/product/B082SN82HV/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
  
 Feature:
 1. 3.3v, 5V, 12V fixed voltage output and adjustable voltage output.
