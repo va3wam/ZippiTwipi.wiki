@@ -1,13 +1,18 @@
 Welcome to the ZippiTwipi wiki! This robot is an experimental platform used to experiment with balancing methods for a two wheeled inverted pendulum style of robot using DC motors.  
 
 # Goals
-The design goals of this iteration of robot build builds upon what has been learned during the parallel project building the Twipe robot. Specific things we hope to learn/achieve with this project are broken down into three categories. These categories include some high level robot related goals; some specific hardware objectives, and some GitHub related goals. 
+The design goals of this iteration of robot build builds upon what has been learned during the parallel project building the Twipe robot. Specific things we hope to learn/achieve with this project are broken down into three categories. These categories include some high level robot related goals; some specific hardware objectives; some specific software goals and some GitHub related goals. 
 
 ## Robot Goals
 * Test effectiveness of closed loop DC brushed motors vs stepper motors in balancing applications
 * Build a chassis capable of standing from rest on its own
 * Make the robot capable of automatic PID tuning
 * Understand the physics of balancing so we can model future iterations in simulation software
+
+## Software Goals
+* Embrace structures
+* Embrace pointers 
+* Break main code up into function based libraries    
 
 ## Hardware Goals
 * Assess usefulness of buttons with integrated LEDs  
