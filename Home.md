@@ -40,10 +40,9 @@ Specification:
 * Output Current: Max 3A )
 
 ## MD25
-The Robot Electronics MD25 - 12v 2.8A dual H-bridge motor driver is used for the robots main drive motor control. We make use of the I2C and not the serial interface. The I2C interface of the MD25 H-bridge has two notable characteristics. First, the line level is 5VDC instead of 3VDC. Second, 100KHz is the upper speed limit for MD25 H-Bridge instead of the 400KHz that the ESP32 is capable of. 
+The Robot Electronics MD25 - 12v 2.8A dual H-bridge motor driver is used for the robots main drive motor control. We make use of the I2C and not the serial interface. The I2C interface of the MD25 H-bridge has two notable characteristics. First, the line level is 5VDC instead of 3VDC. Second, 100KHz is the upper speed limit for MD25 H-Bridge instead of the 400KHz that the ESP32 is capable of.
 
-## Logic Level Converter
-A KeeYees 4 Channel I2C Logic Level Converter Bi-Directional Module 3.3V to 5V Shifter is used to convert I2C signal levels between the ESP32 (3.3VDC) and the MD25 (5.0 VDC)
+The MD25 motor controller and EMG30 DC motors detailed below were scavenged from a balancing robot project that was abandoned a number of years ago. This gear can still be purchased today [here](https://robot-electronics.co.uk/md25-12v-2-8a-dual-h-bridge.html).  
    
 ## EMG30
 The main drive motors of the robot are a pair of Robot Electronics EMG30 GearMotors with encoders. The robot
@@ -57,6 +56,9 @@ The EMG30 is a 12v motor fully equipped with encoders and a 30:1 reduction gearb
 * Stall current 2.5A 
 * Rated output 4.22W 
 * Encoder counts 360 per drive shaft turn
+
+## Logic Level Converter
+A KeeYees 4 Channel I2C Logic Level Converter Bi-Directional Module 3.3V to 5V Shifter is used to convert I2C signal levels between the ESP32 SOC (3.3VDC) and the MD25 motor controller (5.0 VDC)
 
 ## MPU6050
 This is the development board that houses the gyroscope and accelerometer used to detect the orientaiton of the robot. 
