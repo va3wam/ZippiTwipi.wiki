@@ -4,11 +4,15 @@ Welcome to the ZippiTwipi wiki! This robot is an experimental platform used to e
 The design goals of this iteration of robot build builds upon what has been learned during the parallel project building the Twipe robot. Specific things we hope to learn/achieve with this project are broken down into Robot related goals and GitHub related goals and are listed below:
 
 ## Robot Goals
-* Test out the performance of DC motors vs stepper motor
+* Test effectiveness of closed loop DC brushed motors vs stepper motor
 * Build chassis capable of standing from rest on its own
 * Make the robot capable of automatic PID tuning
-* Refine the quick release battery mechanism
 * Understand the physics of balancing so we can model future iterations in software
+
+## Hardware Goals
+* Assess usefulness of buttons with integrated LEDs  
+* Refine the quick release battery mechanism
+* Achieve near-neutral weigh distribution
 
 ## GitHub Goals
 * Refine our use of projects
