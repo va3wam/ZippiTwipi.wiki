@@ -118,7 +118,7 @@ To power the ESP32 from the battery a zdyCGTime Micro USB Screw Terminal Block C
 The quick-change battery feature is possible thanks to the Battery Adapter for DeWALT 20v Max 18v Dock Power which can be purchased [here](https://www.amazon.com/gp/product/B08B1GLBCV/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
 
 ## FeatherWing Tripler Mini Kit 
-This is a prototyping board for Adafruit Feather compatible boards, which is what the Huzzah32 is.
+This is a prototyping board for Adafruit Feather compatible boards. This feather board system provides an easy framework for rapid prototyping circuits based around the Huzzah32 development board.You can purchase this expansion board [here](https://www.adafruit.com/product/3417)
 
 ## LCD
 See LCD information [here](https://github.com/va3wam/TWIPi/wiki/1.4.5-LCD)
