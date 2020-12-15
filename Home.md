@@ -120,5 +120,5 @@ The quick-change battery feature is possible thanks to the Battery Adapter for D
 ## FeatherWing Tripler Mini Kit 
 This is a prototyping board for Adafruit Feather compatible boards, which is what the Huzzah32 is.
 
-## LED
+## LCD
 See LCD information [here](https://github.com/va3wam/TWIPi/wiki/1.4.5-LCD)
