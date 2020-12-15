@@ -1,7 +1,7 @@
-Welcome to the ZippiTwipi wiki! This robot is an experimental platform used to investigate balancing methods for a two wheeled inverted pendulum style of robot using DC motors.  
+Welcome to the ZippiTwipi wiki. This repository contains the source code for a two wheeled inverted pendulum style robot. This platform will be used to investigate balancing methods for a two wheeled inverted pendulum style of robot using DC motors. It will also be used to refine our understanding and use of the Git and GitHub development tool suite.  
 
 # Goals
-The design goals of this iteration of robot build builds upon what has been learned during the parallel project building the Twipe robot. Specific things we hope to learn/achieve with this project are broken down into three categories. These categories include some high level robot related goals; some specific hardware objectives; some specific software goals and some GitHub related goals. 
+The design goals of this robot application will build upon what has been learned during the execution of a parallel project detailed in the [va3wam Twipe robot repository](https://github.com/va3wam/TWIPe). Specific things that we hope to learn/achieve with this project are broken down into four categories. These categories include some high level robot related goals; some specific software objectives; some specific hardware goals and some specific GitHub tool chain related goals. All tasks, issues, goals and milestones are tracked in this repository under the [projects tab](). 
 
 ## Robot Goals
 * Test effectiveness of closed loop DC brushed motors vs stepper motors in balancing applications
