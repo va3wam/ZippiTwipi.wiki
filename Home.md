@@ -51,11 +51,13 @@ Specification:
 ## MD25
 The Robot Electronics MD25 - 12v 2.8A dual H-bridge motor driver is used for the robots main drive motor control. We make use of the I2C and not the serial interface. The I2C interface of the MD25 H-bridge has two notable characteristics. First, the line level is 5VDC instead of 3VDC. Second, 100KHz is the upper speed limit for MD25 H-Bridge instead of the 400KHz that the ESP32 is capable of.
 
-The MD25 motor controller and EMG30 DC motors detailed below were scavenged from a balancing robot project that was abandoned a number of years ago. This gear can still be purchased today [here](https://robot-electronics.co.uk/md25-12v-2-8a-dual-h-bridge.html).  
+The MD25 motor controller and EMG30 DC motors detailed below were scavenged from a balancing robot project that was abandoned a number of years ago. This controller can still be purchased today (bundled with the EMG30 motor) [here](https://robot-electronics.co.uk/md25-12v-2-8a-dual-h-bridge.html).  
    
 ## EMG30
 The main drive motors of the robot are a pair of Robot Electronics EMG30 GearMotors with encoders. The robot
-The EMG30 is a 12v motor fully equipped with encoders and a 30:1 reduction gearbox. Here are its specs.
+The EMG30 is a 12v motor fully equipped with encoders and a 30:1 reduction gearbox. This motor can still be purchased today (bundled with the MD25 controller) [here](https://robot-electronics.co.uk/md25-12v-2-8a-dual-h-bridge.html).
+
+Here are its specs.
 * Rated voltage 12v 
 * Rated torque 1.5kg/cm 
 * Rated speed 170rpm 
