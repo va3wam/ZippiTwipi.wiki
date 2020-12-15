@@ -69,7 +69,7 @@ Here are its specs.
 * Encoder counts 360 per drive shaft turn
 
 ## Logic Level Converter
-A KeeYees 4 Channel I2C Logic Level Converter Bi-Directional Module 3.3V to 5V Shifter is used to convert I2C signal levels between the ESP32 SOC (3.3VDC) and the MD25 motor controller (5.0 VDC)
+A KeeYees 4 Channel I2C Logic Level Converter Bi-Directional Module 3.3V to 5V Shifter is used to convert I2C signal levels between the ESP32 SOC (3.3VDC) and the MD25 motor controller (5.0 VDC). You can purchase these boards [here](https://www.amazon.ca/gp/product/B07LG646VS/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)
 
 ## MPU6050
 This is the development board that houses the gyroscope and accelerometer used to detect the orientaiton of the robot. 
