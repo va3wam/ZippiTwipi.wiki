@@ -112,7 +112,7 @@ Twidec/12Pcs 5A 125 250V AC SPDT 1NO Short Metal Hinge Roller Lever Arm Switch S
 A DEWALT DCB230C 20V Battery Pack including 1 battery and one charger is used to power the robot. You can order this item [here](https://www.amazon.ca/gp/product/B079LDT7ML/ref=ppx_yo_dt_b_asin_title_o09_s01?ie=UTF8&psc=1)
 
 ## USB power cable
-To power the ESP32 from the battery a zdyCGTime Micro USB Screw Terminal Block Connector Cable Micro USB 2.0 Male Plug to 5 Pin/Way Female Bolt Screw with Shield terminals Pluggable Type Adapter Cable (Male) is used. You can order this item [here](https://www.amazon.ca/gp/product/B07QQLDTQH/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1)
+To power the ESP32 from the battery a zdyCGTime Micro USB Screw Terminal Block Connector Cable Micro USB 2.0 Male Plug to 5 Pin/Way Female Bolt Screw with Shield terminals Pluggable Type Adapter Cable (Male) is used. You can order this item [here](https://www.amazon.ca/gp/product/B07QQLDTQH/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1). Find the wiring details for this cable [here](https://github.com/va3wam/ZippiTwipi/blob/master/doc/microUSB2-to-huzzah32-power-wiring.ods).
 
 ## Battery Mounting Port
 The quick-change battery feature is possible thanks to the Battery Adapter for DeWALT 20v Max 18v Dock Power which can be purchased [here](https://www.amazon.com/gp/product/B08B1GLBCV/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)
