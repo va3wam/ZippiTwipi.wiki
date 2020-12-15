@@ -55,7 +55,7 @@ The MD25 motor controller and EMG30 DC motors detailed below were scavenged from
    
 ## EMG30
 The main drive motors of the robot are a pair of Robot Electronics EMG30 GearMotors with encoders. The robot
-The EMG30 is a 12v motor fully equipped with encoders and a 30:1 reduction gearbox. This motor can still be purchased today (bundled with the MD25 controller) [here](https://robot-electronics.co.uk/md25-12v-2-8a-dual-h-bridge.html).
+The EMG30 is a 12v motor fully equipped with encoders and a 30:1 reduction gearbox. This motor can still be purchased today (bundled with the MD25 h-bridge driver) [here](https://robot-electronics.co.uk/md25-12v-2-8a-dual-h-bridge.html).
 
 Here are its specs.
 * Rated voltage 12v 
