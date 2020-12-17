@@ -1,3 +1,4 @@
+<img src="./img/zippiTwipi.jpg" alt="ZipiTwipi Robot" width="800" height="500"> 
 Welcome to the ZippiTwipi wiki. This repository contains the source code for a two wheeled inverted pendulum style robot. This platform will be used to investigate balancing methods for a two wheeled inverted pendulum style of robot using DC motors. It will also be used to refine our understanding and use of the Git and GitHub development tool suite.  
 
 # Goals
